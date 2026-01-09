@@ -1,0 +1,42 @@
+body {
+  background: #0f0f0f;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+video {
+  width: 640px;
+  margin-bottom: 20px;
+}
+
+/* Timeline bar */
+#timeline {
+  position: relative;
+  width: 640px;
+  height: 6px;
+  background: #555;
+  margin: auto;
+  cursor: pointer;
+}
+
+/* Preview popup */
+#previewBox {
+  position: absolute;
+  bottom: 14px;
+  width: 160px;
+  display: none;
+  text-align: center;
+}
+
+#previewImg {
+  width: 100%;
+  border-radius: 4px;
+}
+
+#timestamp {
+  display: block;
+  background: black;
+  font-size: 12px;
+  padding: 2px;
+}
